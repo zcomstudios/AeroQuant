@@ -1,0 +1,6 @@
+{
+  "name": "AeroQuant Terminal",
+  "description": "Real-time crypto trading platform with automated algorithmic strategy execution, multi-timeframe candlestick charting, and predictive Cone of Uncertainty price extrapolation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
